@@ -1,0 +1,13 @@
+# Duplicate copies
+* - Copy*
+*Copy.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+*.ipynb_checkpoints/
+
+# Over GitHub's 100 MB limit; recreate it with train.py
+data3.pt

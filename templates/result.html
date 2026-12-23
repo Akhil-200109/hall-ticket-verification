@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hall Ticket Prediction Page</title>
+    <style>
+        .heading2{
+            color: #080808;
+            font-size: 30px;
+            font-family: system-ui;
+            text-align: center;
+        }
+
+        html {
+            height:100%;
+            background: url('static/img2.jpg') no-repeat center center fixed; 
+            -webkit-background-size: cover;
+            -moz-background-size: cover;
+            -o-background-size: cover;
+            background-size: cover;
+        }
+
+        .result-box {
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 10px;
+            padding: 20px;
+            margin: 30px auto;
+            width: 80%;
+            max-width: 600px;
+            text-align: center;
+            font-family: system-ui;
+        }
+
+        .result-box p {
+            margin-bottom: 5px;
+            font-size: 18px;
+        }
+  
+    </style>
+</head>
+<body>
+    
+    <div class="heading2">
+        <p>Hall Ticket Prediction Page</p>
+    </div>
+
+    <div class="result-box">
+        <p>Status: {{status}}</p>
+        <p>Name: {{name}}</p>
+        <p>Regno: {{regno}}</p>
+        <p>Centre: {{centre}}</p>
+        <p>Branch: {{branch}}</p>
+        <p>Month: December</p>
+        <p>Year: 2022</p>
+    </div>
+
+</body>
+</html>
